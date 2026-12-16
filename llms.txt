@@ -1,0 +1,19 @@
+# property-deadline-reminder-python
+
+> Schedule property-management deadline reminders with typed Python models.
+
+## What this repository proves
+
+User outcome: A typed deadline rule and a small cron registration flow for property-management services.
+Use case: property-deadline-reminders
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `CronClient`
+
+Infrai capabilities used: cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_reminder_scheduler.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
